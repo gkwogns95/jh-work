@@ -2,6 +2,8 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
+<!-- 검색엔진 색인 차단 (구글·네이버 등) -->
+<meta name="robots" content="noindex, nofollow, noarchive">
 <script>
   (function(){
     /* 1순위: 사용자가 직접 고른 값 / 2순위: OS의 시스템 설정 */
@@ -30,7 +32,7 @@
 
 <!-- ============================================================
      배포 주소가 바뀌면 아래 절대주소들을 함께 고쳐야 합니다.
-     (canonical / og:url / og:image / twitter:image / JSON-LD의 url·image — 총 6곳)
+     (canonical / og:url / og:image / twitter:image — 총 4곳)
      카카오톡은 og:image가 절대주소가 아니면 썸네일을 띄우지 않습니다.
      ============================================================ -->
 <link rel="canonical" href="https://gkwogns95.github.io/portfolio/">
@@ -67,46 +69,6 @@
 <meta name="twitter:description" content="딥보이스 탐지, RAG, LLM 파인튜닝 연구와 생성형 AI 서비스 개발. 연구 논문 2편, 특허 출원 1건, ASK 2024 우수논문상.">
 <meta name="twitter:image" content="https://gkwogns95.github.io/portfolio/assets/og-image.png">
 
-<!-- 구조화 데이터 — 구글이 이름·직함·학력·소속·수상을 한 인물로 묶어 인식하게 함 -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "하재훈",
-  "alternateName": "Jaehoon Ha",
-  "jobTitle": ["AI Engineer", "Data Scientist"],
-  "description": "딥보이스 탐지, RAG, LLM 파인튜닝 연구와 생성형 AI 서비스 개발을 하는 AI 엔지니어이자 데이터 사이언티스트.",
-  "url": "https://gkwogns95.github.io/portfolio/",
-  "image": "https://gkwogns95.github.io/portfolio/assets/og-image.png",
-  "sameAs": ["https://www.instagram.com/hooni._.95"],
-  "worksFor": {
-    "@type": "Organization",
-    "name": "엘림넷"
-  },
-  "alumniOf": [
-    {
-      "@type": "CollegeOrUniversity",
-      "name": "Pennsylvania State University",
-      "sameAs": "https://www.psu.edu/"
-    },
-    {
-      "@type": "CollegeOrUniversity",
-      "name": "연세대학교 대학원",
-      "sameAs": "https://www.yonsei.ac.kr/"
-    }
-  ],
-  "knowsAbout": [
-    "생성형 AI", "Large Language Model", "Prompt Engineering",
-    "Retrieval-Augmented Generation", "LLM Fine-tuning",
-    "Deepfake Detection", "통계 분석", "Machine Learning"
-  ],
-  "award": [
-    "ASK 2024 학회 우수논문상 (1저자)",
-    "2024 연세 디지털헬스케어대회 장려상",
-    "LG Aimers 4기 해커톤 844팀 중 30위"
-  ]
-}
-</script>
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
